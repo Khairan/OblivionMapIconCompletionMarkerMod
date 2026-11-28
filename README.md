@@ -1,4 +1,4 @@
-Fork of MapIconCompletionMarkerMod with fix for latest UE4SS builds (2026).
+Fork of MapIconCompletionMarkerMod by rebecca-butler with fix for latest UE4SS builds (2026).
 
 # MapIconCompletionMarkerMod
 This is a mod for Oblivion Remastered that allows you to to manually mark world map icons as completed.
