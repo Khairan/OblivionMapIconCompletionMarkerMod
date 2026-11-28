@@ -1,3 +1,5 @@
+Fork of MapIconCompletionMarkerMod with fix for latest UE4SS builds (2026).
+
 # MapIconCompletionMarkerMod
 This is a mod for Oblivion Remastered that allows you to to manually mark world map icons as completed.
 This helps you track what you've finished, which is especially useful for Oblivion Gates and dungeons.
