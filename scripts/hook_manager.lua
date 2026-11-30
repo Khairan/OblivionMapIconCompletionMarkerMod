@@ -14,7 +14,7 @@ function HookManager.Register(key, functionPath, callback)
         path = functionPath,
         pre = preId,
         post = postId,
-        fn = callback -- Удерживаем ссылку от FCallbackGarbageCollector
+        fn = callback
     }
 end
 
